@@ -1,0 +1,857 @@
+[
+  {
+    "arabic": "الله",
+    "translation": "Allah — The one true God, worthy of all worship.",
+    "category": "Qurʾānic Terms"
+  },
+  {
+    "arabic": "القرآن",
+    "translation": "The Qur'an — The final revelation from Allah to Prophet Muhammad ﷺ.",
+    "category": "Qurʾānic Terms"
+  },
+  {
+    "arabic": "الوحي",
+    "translation": "Revelation — How Allah conveys guidance to His prophets.",
+    "category": "Qurʾānic Terms"
+  },
+  {
+    "arabic": "الفرقان",
+    "translation": "The Criterion — A name of the Qur'an that differentiates truth from falsehood.",
+    "category": "Qurʾānic Terms"
+  },
+  {
+    "arabic": "الذكر",
+    "translation": "The Reminder — Another name for the Qur'an.",
+    "category": "Qurʾānic Terms"
+  },
+  {
+    "arabic": "الكتاب",
+    "translation": "The Book — Refers to the Qur'an.",
+    "category": "Qurʾānic Terms"
+  },
+  {
+    "arabic": "السورة",
+    "translation": "Surah — A chapter of the Qur'an.",
+    "category": "Qurʾānic Terms"
+  },
+  {
+    "arabic": "الآية",
+    "translation": "Ayah — A verse of the Qur'an.",
+    "category": "Qurʾānic Terms"
+  },
+  {
+    "arabic": "اللوح المحفوظ",
+    "translation": "The Preserved Tablet — Where all decrees are written.",
+    "category": "Qurʾānic Terms"
+  },
+  {
+    "arabic": "الرحمن",
+    "translation": "The Most Merciful — A Name of Allah.",
+    "category": "Qurʾānic Terms"
+  },
+  {
+    "arabic": "الرحيم",
+    "translation": "The Bestower of Mercy — A Name of Allah.",
+    "category": "Qurʾānic Terms"
+  },
+  {
+    "arabic": "الغفور",
+    "translation": "The All-Forgiving — A Name of Allah.",
+    "category": "Qurʾānic Terms"
+  },
+  {
+    "arabic": "العزيز",
+    "translation": "The Almighty — A Name of Allah.",
+    "category": "Qurʾānic Terms"
+  },
+  {
+    "arabic": "الجبار",
+    "translation": "The Compeller — A Name of Allah.",
+    "category": "Qurʾānic Terms"
+  },
+  {
+    "arabic": "الخالق",
+    "translation": "The Creator — A Name of Allah.",
+    "category": "Qurʾānic Terms"
+  },
+  {
+    "arabic": "البارئ",
+    "translation": "The Originator — A Name of Allah.",
+    "category": "Qurʾānic Terms"
+  },
+  {
+    "arabic": "المصور",
+    "translation": "The Fashioner — A Name of Allah.",
+    "category": "Qurʾānic Terms"
+  },
+  {
+    "arabic": "الملك",
+    "translation": "The King — A Name of Allah.",
+    "category": "Qurʾānic Terms"
+  },
+  {
+    "arabic": "القدوس",
+    "translation": "The Most Holy — A Name of Allah.",
+    "category": "Qurʾānic Terms"
+  },
+  {
+    "arabic": "السلام",
+    "translation": "The Source of Peace — A Name of Allah.",
+    "category": "Qurʾānic Terms"
+  },
+  {
+    "arabic": "المؤمن",
+    "translation": "The Granter of security — A Name of Allah.",
+    "category": "Qurʾānic Terms"
+  },
+  {
+    "arabic": "المهيمن",
+    "translation": "The Protector — A Name of Allah.",
+    "category": "Qurʾānic Terms"
+  },
+  {
+    "arabic": "العليم",
+    "translation": "The All-Knowing — A Name of Allah.",
+    "category": "Qurʾānic Terms"
+  },
+  {
+    "arabic": "السميع",
+    "translation": "The All-Hearing — A Name of Allah.",
+    "category": "Qurʾānic Terms"
+  },
+  {
+    "arabic": "البصير",
+    "translation": "The All-Seeing — A Name of Allah.",
+    "category": "Qurʾānic Terms"
+  },
+  {
+    "arabic": "الحي",
+    "translation": "The Ever-Living — A Name of Allah.",
+    "category": "Qurʾānic Terms"
+  },
+  {
+    "arabic": "القيوم",
+    "translation": "The Sustainer — A Name of Allah.",
+    "category": "Qurʾānic Terms"
+  },
+  {
+    "arabic": "الصمد",
+    "translation": "The Eternal Refuge — A Name of Allah.",
+    "category": "Qurʾānic Terms"
+  },
+  {
+    "arabic": "الأحد",
+    "translation": "The One — A Name of Allah.",
+    "category": "Qurʾānic Terms"
+  },
+  {
+    "arabic": "الغني",
+    "translation": "The Self-Sufficient — A Name of Allah.",
+    "category": "Qurʾānic Terms"
+  },
+  {
+    "arabic": "الولي",
+    "translation": "The Protecting Friend — A Name of Allah.",
+    "category": "Qurʾānic Terms"
+  },
+  {
+    "arabic": "النصير",
+    "translation": "The Helper — A Name of Allah.",
+    "category": "Qurʾānic Terms"
+  },
+  {
+    "arabic": "الوكيل",
+    "translation": "The Disposer of affairs — A Name of Allah.",
+    "category": "Qurʾānic Terms"
+  },
+  {
+    "arabic": "الهادي",
+    "translation": "The Guide — A Name of Allah.",
+    "category": "Qurʾānic Terms"
+  },
+  {
+    "arabic": "النور",
+    "translation": "The Light — A Name of Allah.",
+    "category": "Qurʾānic Terms"
+  },
+  {
+    "arabic": "الحق",
+    "translation": "The Truth — A Name of Allah.",
+    "category": "Qurʾānic Terms"
+  },
+  {
+    "arabic": "الواسع",
+    "translation": "The All-Encompassing — A Name of Allah.",
+    "category": "Qurʾānic Terms"
+  },
+  {
+    "arabic": "الوكيل",
+    "translation": "The Trustee — A Name of Allah.",
+    "category": "Qurʾānic Terms"
+  },
+  {
+    "arabic": "المتين",
+    "translation": "The Firm One — A Name of Allah.",
+    "category": "Qurʾānic Terms"
+  },
+  {
+    "arabic": "الماجد",
+    "translation": "The Illustrious — A Name of Allah.",
+    "category": "Qurʾānic Terms"
+  },
+  {
+    "arabic": "البر",
+    "translation": "The Most Kind — A Name of Allah.",
+    "category": "Qurʾānic Terms"
+  },
+  {
+    "arabic": "التوحيد",
+    "translation": "Singling out Allah in worship, Lordship, and Names and Attributes.",
+    "category": "ʿAqīdah"
+  },
+  {
+    "arabic": "الشرك",
+    "translation": "Associating partners with Allah in worship.",
+    "category": "ʿAqīdah"
+  },
+  {
+    "arabic": "الإيمان",
+    "translation": "Faith — belief in the heart, speech on the tongue, and action by the limbs.",
+    "category": "ʿAqīdah"
+  },
+  {
+    "arabic": "الكفر",
+    "translation": "Disbelief — rejecting what Allah revealed.",
+    "category": "ʿAqīdah"
+  },
+  {
+    "arabic": "النفاق",
+    "translation": "Hypocrisy — showing Islam outwardly while concealing disbelief.",
+    "category": "ʿAqīdah"
+  },
+  {
+    "arabic": "القدر",
+    "translation": "Divine decree — Allah’s knowledge, writing, will, and creation of all things.",
+    "category": "ʿAqīdah"
+  },
+  {
+    "arabic": "الولاء",
+    "translation": "Loyalty — allegiance to Allah and the believers.",
+    "category": "ʿAqīdah"
+  },
+  {
+    "arabic": "البراء",
+    "translation": "Disavowal — freeing oneself from shirk and its people.",
+    "category": "ʿAqīdah"
+  },
+  {
+    "arabic": "السنة",
+    "translation": "The way of the Prophet ﷺ in belief, worship, and manners.",
+    "category": "ʿAqīdah"
+  },
+  {
+    "arabic": "البدعة",
+    "translation": "Religious innovation — introducing into religion what is not from it.",
+    "category": "ʿAqīdah"
+  },
+  {
+    "arabic": "العقيدة",
+    "translation": "Creed — what a Muslim holds in his heart about Allah, His angels, books, messengers, and the unseen.",
+    "category": "ʿAqīdah"
+  },
+  {
+    "arabic": "الإسلام",
+    "translation": "Islam — submission to Allah with tawḥīd, obedience, and dissociation from shirk.",
+    "category": "ʿAqīdah"
+  },
+  {
+    "arabic": "الإحسان",
+    "translation": "Excellence — worshipping Allah as though you see Him.",
+    "category": "ʿAqīdah"
+  },
+  {
+    "arabic": "الشفاعة",
+    "translation": "Intercession — permission by Allah for prophets and others to intercede.",
+    "category": "ʿAqīdah"
+  },
+  {
+    "arabic": "اليقين",
+    "translation": "Certainty — unwavering faith in Allah’s promises.",
+    "category": "ʿAqīdah"
+  },
+  {
+    "arabic": "التقوى",
+    "translation": "Piety — guarding oneself from sin by obedience to Allah.",
+    "category": "ʿAqīdah"
+  },
+  {
+    "arabic": "الرجاء",
+    "translation": "Hope — longing for Allah’s mercy.",
+    "category": "ʿAqīdah"
+  },
+  {
+    "arabic": "الخوف",
+    "translation": "Fear — reverence and awe of Allah that prevents disobedience.",
+    "category": "ʿAqīdah"
+  },
+  {
+    "arabic": "المحبة",
+    "translation": "Love — loving Allah above all and what He loves.",
+    "category": "ʿAqīdah"
+  },
+  {
+    "arabic": "الرضا",
+    "translation": "Contentment — being pleased with Allah’s decree.",
+    "category": "ʿAqīdah"
+  },
+  {
+    "arabic": "الاستغاثة",
+    "translation": "Seeking aid — calling upon Allah for help.",
+    "category": "ʿAqīdah"
+  },
+  {
+    "arabic": "الدعاء",
+    "translation": "Supplication — calling upon Allah with need and humility.",
+    "category": "ʿAqīdah"
+  },
+  {
+    "arabic": "التوكل",
+    "translation": "Reliance — trusting Allah while taking lawful means.",
+    "category": "ʿAqīdah"
+  },
+  {
+    "arabic": "الاستعاذة",
+    "translation": "Seeking refuge — seeking protection with Allah.",
+    "category": "ʿAqīdah"
+  },
+  {
+    "arabic": "الاستعانة",
+    "translation": "Seeking assistance — asking Allah for help.",
+    "category": "ʿAqīdah"
+  },
+  {
+    "arabic": "العبادة",
+    "translation": "Worship — all that Allah loves and is pleased with of statements and actions.",
+    "category": "ʿAqīdah"
+  },
+  {
+    "arabic": "الربوبية",
+    "translation": "Lordship — Allah’s sole act of creating, owning, and sustaining.",
+    "category": "ʿAqīdah"
+  },
+  {
+    "arabic": "الألوهية",
+    "translation": "Divinity — Allah’s sole right to be worshipped.",
+    "category": "ʿAqīdah"
+  },
+  {
+    "arabic": "الأسماء والصفات",
+    "translation": "Allah’s Names and Attributes — as affirmed in Qur’an and Sunnah.",
+    "category": "ʿAqīdah"
+  },
+  {
+    "arabic": "الجنة",
+    "translation": "Paradise — the eternal abode of the believers.",
+    "category": "ʿAqīdah"
+  },
+  {
+    "arabic": "النار",
+    "translation": "Hellfire — the eternal abode of disbelievers.",
+    "category": "ʿAqīdah"
+  },
+  {
+    "arabic": "اليوم الآخر",
+    "translation": "The Last Day — resurrection, reckoning, and eternal judgment.",
+    "category": "ʿAqīdah"
+  },
+  {
+    "arabic": "الملائكة",
+    "translation": "The angels — noble created beings who never disobey Allah.",
+    "category": "ʿAqīdah"
+  },
+  {
+    "arabic": "الرسل",
+    "translation": "The messengers — those chosen by Allah to deliver His message.",
+    "category": "ʿAqīdah"
+  },
+  {
+    "arabic": "الكتب",
+    "translation": "The books — revelations sent by Allah (Torah, Injīl, Zabūr, Qur’an).",
+    "category": "ʿAqīdah"
+  },
+  {
+    "arabic": "العرش",
+    "translation": "The Throne — Allah’s mighty throne above the heavens.",
+    "category": "ʿAqīdah"
+  },
+  {
+    "arabic": "الكرسي",
+    "translation": "The Footstool — Allah’s kursī mentioned in Ayat al-Kursī.",
+    "category": "ʿAqīdah"
+  },
+  {
+    "arabic": "الساعة",
+    "translation": "The Hour — the coming of the Last Day.",
+    "category": "ʿAqīdah"
+  },
+  {
+    "arabic": "الحساب",
+    "translation": "Reckoning — the judgment of deeds on the Last Day.",
+    "category": "ʿAqīdah"
+  },
+  {
+    "arabic": "الميزان",
+    "translation": "The Scale — where deeds are weighed on the Last Day.",
+    "category": "ʿAqīdah"
+  },
+  {
+    "arabic": "الصراط",
+    "translation": "The Bridge — over Hell, which people will cross according to their deeds.",
+    "category": "ʿAqīdah"
+  },
+  {
+    "arabic": "الصلاة",
+    "translation": "Ṣalāh — the ritual prayer performed five times daily.",
+    "category": "Fiqh"
+  },
+  {
+    "arabic": "الزكاة",
+    "translation": "Zakāh — obligatory charity to purify wealth.",
+    "category": "Fiqh"
+  },
+  {
+    "arabic": "الصوم",
+    "translation": "Ṣawm — fasting from food, drink, and desires from dawn to sunset.",
+    "category": "Fiqh"
+  },
+  {
+    "arabic": "الحج",
+    "translation": "Ḥajj — pilgrimage to Makkah once in a lifetime for those able.",
+    "category": "Fiqh"
+  },
+  {
+    "arabic": "العمرة",
+    "translation": "ʿUmrah — lesser pilgrimage that can be done any time of year.",
+    "category": "Fiqh"
+  },
+  {
+    "arabic": "الوضوء",
+    "translation": "Wuḍūʾ — minor ablution for prayer.",
+    "category": "Fiqh"
+  },
+  {
+    "arabic": "الغسل",
+    "translation": "Ghusl — major ritual bath for major impurity.",
+    "category": "Fiqh"
+  },
+  {
+    "arabic": "التيمم",
+    "translation": "Tayammum — dry ablution with clean earth when water is unavailable.",
+    "category": "Fiqh"
+  },
+  {
+    "arabic": "النجاسة",
+    "translation": "Najāsah — impurities that must be removed.",
+    "category": "Fiqh"
+  },
+  {
+    "arabic": "الطهارة",
+    "translation": "Ṭahārah — ritual purity.",
+    "category": "Fiqh"
+  },
+  {
+    "arabic": "القبلة",
+    "translation": "Qiblah — direction of prayer towards the Kaʿbah.",
+    "category": "Fiqh"
+  },
+  {
+    "arabic": "الركوع",
+    "translation": "Rukūʿ — bowing in prayer.",
+    "category": "Fiqh"
+  },
+  {
+    "arabic": "السجود",
+    "translation": "Sujūd — prostration in prayer.",
+    "category": "Fiqh"
+  },
+  {
+    "arabic": "التشهد",
+    "translation": "Tashahhud — the sitting testimony in prayer.",
+    "category": "Fiqh"
+  },
+  {
+    "arabic": "السلام",
+    "translation": "Salām — the final salutation ending prayer.",
+    "category": "Fiqh"
+  },
+  {
+    "arabic": "الأذان",
+    "translation": "Adhān — call to prayer.",
+    "category": "Fiqh"
+  },
+  {
+    "arabic": "الإقامة",
+    "translation": "Iqāmah — second, shorter call to prayer.",
+    "category": "Fiqh"
+  },
+  {
+    "arabic": "الوتر",
+    "translation": "Witr — odd-numbered night prayer.",
+    "category": "Fiqh"
+  },
+  {
+    "arabic": "الجنابة",
+    "translation": "Janābah — state of major impurity.",
+    "category": "Fiqh"
+  },
+  {
+    "arabic": "الحيض",
+    "translation": "Ḥayḍ — menstruation.",
+    "category": "Fiqh"
+  },
+  {
+    "arabic": "النفاس",
+    "translation": "Nifās — postpartum bleeding.",
+    "category": "Fiqh"
+  },
+  {
+    "arabic": "الكفارة",
+    "translation": "Kaffārah — expiation for certain sins or mistakes.",
+    "category": "Fiqh"
+  },
+  {
+    "arabic": "النذر",
+    "translation": "Nadhr — vow made to Allah.",
+    "category": "Fiqh"
+  },
+  {
+    "arabic": "الأضحية",
+    "translation": "Uḍḥiyah — sacrificial animal at ʿĪd al-Aḍḥā.",
+    "category": "Fiqh"
+  },
+  {
+    "arabic": "النكاح",
+    "translation": "Nikāḥ — marriage contract.",
+    "category": "Fiqh"
+  },
+  {
+    "arabic": "الطلاق",
+    "translation": "Ṭalāq — divorce.",
+    "category": "Fiqh"
+  },
+  {
+    "arabic": "العدة",
+    "translation": "ʿIddah — waiting period after divorce or death of husband.",
+    "category": "Fiqh"
+  },
+  {
+    "arabic": "الخلع",
+    "translation": "Khulʿ — divorce initiated by the wife with compensation.",
+    "category": "Fiqh"
+  },
+  {
+    "arabic": "الظهار",
+    "translation": "Ẓihār — pre-Islamic form of divorce nullified by Islam.",
+    "category": "Fiqh"
+  },
+  {
+    "arabic": "الإيلاء",
+    "translation": "Īlāʾ — oath by a husband to abstain from his wife.",
+    "category": "Fiqh"
+  },
+  {
+    "arabic": "اللعان",
+    "translation": "Liʿān — mutual cursing between spouses in case of false accusation.",
+    "category": "Fiqh"
+  },
+  {
+    "arabic": "الربا",
+    "translation": "Ribā — usury or interest, prohibited in Islam.",
+    "category": "Fiqh"
+  },
+  {
+    "arabic": "البيع",
+    "translation": "Bayʿ — sale contract.",
+    "category": "Fiqh"
+  },
+  {
+    "arabic": "الإجارة",
+    "translation": "Ijārah — rental or lease contract.",
+    "category": "Fiqh"
+  },
+  {
+    "arabic": "القرض",
+    "translation": "Qarḍ — loan contract.",
+    "category": "Fiqh"
+  },
+  {
+    "arabic": "الرهن",
+    "translation": "Rahn — pledged collateral for a debt.",
+    "category": "Fiqh"
+  },
+  {
+    "arabic": "الحوالة",
+    "translation": "Ḥawālah — debt transfer contract.",
+    "category": "Fiqh"
+  },
+  {
+    "arabic": "الوكالة",
+    "translation": "Wakālah — agency contract.",
+    "category": "Fiqh"
+  },
+  {
+    "arabic": "الشركة",
+    "translation": "Sharīkah — partnership contract.",
+    "category": "Fiqh"
+  },
+  {
+    "arabic": "المزارعة",
+    "translation": "Muzāraʿah — sharecropping contract.",
+    "category": "Fiqh"
+  },
+  {
+    "arabic": "المساقاة",
+    "translation": "Musāqāh — irrigation partnership contract.",
+    "category": "Fiqh"
+  },
+  {
+    "arabic": "الوقف",
+    "translation": "Waqf — charitable endowment.",
+    "category": "Fiqh"
+  },
+  {
+    "arabic": "الوصية",
+    "translation": "Waṣiyyah — will or bequest.",
+    "category": "Fiqh"
+  },
+  {
+    "arabic": "الميراث",
+    "translation": "Mīrāth — inheritance law.",
+    "category": "Fiqh"
+  },
+  {
+    "arabic": "الحدود",
+    "translation": "Ḥudūd — fixed legal punishments.",
+    "category": "Fiqh"
+  },
+  {
+    "arabic": "القصاص",
+    "translation": "Qiṣāṣ — retribution in kind for murder or injury.",
+    "category": "Fiqh"
+  },
+  {
+    "arabic": "الدية",
+    "translation": "Diyah — blood money compensation.",
+    "category": "Fiqh"
+  },
+  {
+    "arabic": "التعزير",
+    "translation": "Taʿzīr — discretionary punishments by a judge.",
+    "category": "Fiqh"
+  },
+  {
+    "arabic": "الحديث",
+    "translation": "Ḥadīth — sayings, actions, and approvals of Prophet Muhammad ﷺ.",
+    "category": "Ḥadīth Sciences"
+  },
+  {
+    "arabic": "السنة",
+    "translation": "Sunnah — the way of the Prophet ﷺ in all affairs.",
+    "category": "Ḥadīth Sciences"
+  },
+  {
+    "arabic": "الإسناد",
+    "translation": "Isnād — chain of narrators transmitting a ḥadīth.",
+    "category": "Ḥadīth Sciences"
+  },
+  {
+    "arabic": "المتن",
+    "translation": "Matn — the text of a ḥadīth.",
+    "category": "Ḥadīth Sciences"
+  },
+  {
+    "arabic": "الصحيح",
+    "translation": "Ṣaḥīḥ — authentic ḥadīth with unbroken chain of trustworthy narrators.",
+    "category": "Ḥadīth Sciences"
+  },
+  {
+    "arabic": "الحسن",
+    "translation": "Ḥasan — good ḥadīth with minor weakness in chain or narrator.",
+    "category": "Ḥadīth Sciences"
+  },
+  {
+    "arabic": "الضعيف",
+    "translation": "Ḍaʿīf — weak ḥadīth with flaws in chain or narrator.",
+    "category": "Ḥadīth Sciences"
+  },
+  {
+    "arabic": "الموضوع",
+    "translation": "Mawḍūʿ — fabricated ḥadīth.",
+    "category": "Ḥadīth Sciences"
+  },
+  {
+    "arabic": "المرفوع",
+    "translation": "Marfūʿ — ḥadīth attributed to the Prophet ﷺ.",
+    "category": "Ḥadīth Sciences"
+  },
+  {
+    "arabic": "الموقوف",
+    "translation": "Mawqūf — statement attributed to a Companion.",
+    "category": "Ḥadīth Sciences"
+  },
+  {
+    "arabic": "المقطوع",
+    "translation": "Maqṭūʿ — statement attributed to a Successor.",
+    "category": "Ḥadīth Sciences"
+  },
+  {
+    "arabic": "المتواتر",
+    "translation": "Mutawātir — ḥadīth narrated by so many it cannot be fabricated.",
+    "category": "Ḥadīth Sciences"
+  },
+  {
+    "arabic": "الآحاد",
+    "translation": "Āḥād — ḥadīth narrated by less than mutawātir number.",
+    "category": "Ḥadīth Sciences"
+  },
+  {
+    "arabic": "المسند",
+    "translation": "Musnad — ḥadīth with complete chain to the Prophet ﷺ.",
+    "category": "Ḥadīth Sciences"
+  },
+  {
+    "arabic": "المرسل",
+    "translation": "Mursal — ḥadīth where Successor omits the Companion.",
+    "category": "Ḥadīth Sciences"
+  },
+  {
+    "arabic": "الشريعة",
+    "translation": "Sharīʿah — Islamic law as revealed by Allah.",
+    "category": "Sharīʿah"
+  },
+  {
+    "arabic": "الأحكام",
+    "translation": "Aḥkām — Islamic legal rulings.",
+    "category": "Sharīʿah"
+  },
+  {
+    "arabic": "الواجب",
+    "translation": "Wājib — obligatory act that brings reward and whose abandonment brings punishment.",
+    "category": "Sharīʿah"
+  },
+  {
+    "arabic": "المستحب",
+    "translation": "Mustaḥabb — recommended act that brings reward but no punishment for abandonment.",
+    "category": "Sharīʿah"
+  },
+  {
+    "arabic": "المباح",
+    "translation": "Mubāḥ — permissible act with no reward or punishment.",
+    "category": "Sharīʿah"
+  },
+  {
+    "arabic": "المكروه",
+    "translation": "Makrūh — disliked act that brings reward for abandonment but no punishment for doing.",
+    "category": "Sharīʿah"
+  },
+  {
+    "arabic": "الحرام",
+    "translation": "Ḥarām — forbidden act that brings punishment and whose abandonment brings reward.",
+    "category": "Sharīʿah"
+  },
+  {
+    "arabic": "الحلال",
+    "translation": "Ḥalāl — lawful and permissible in Islam.",
+    "category": "Sharīʿah"
+  },
+  {
+    "arabic": "الأصول",
+    "translation": "Uṣūl — principles of Islamic jurisprudence.",
+    "category": "Sharīʿah"
+  },
+  {
+    "arabic": "الفروع",
+    "translation": "Furūʿ — branches of Islamic law derived from principles.",
+    "category": "Sharīʿah"
+  },
+  {
+    "arabic": "الإجماع",
+    "translation": "Ijmāʿ — scholarly consensus.",
+    "category": "Sharīʿah"
+  },
+  {
+    "arabic": "القياس",
+    "translation": "Qiyās — analogical reasoning in jurisprudence.",
+    "category": "Sharīʿah"
+  },
+  {
+    "arabic": "الاجتهاد",
+    "translation": "Ijtihād — scholarly effort to derive rulings from sources.",
+    "category": "Sharīʿah"
+  },
+  {
+    "arabic": "التقليد",
+    "translation": "Taqlīd — following a scholar's opinion without knowing the evidence.",
+    "category": "Sharīʿah"
+  },
+  {
+    "arabic": "المذهب",
+    "translation": "Madhhab — school of Islamic jurisprudence.",
+    "category": "Sharīʿah"
+  },
+  {
+    "arabic": "الفتوى",
+    "translation": "Fatwā — religious ruling given by a qualified scholar.",
+    "category": "Sharīʿah"
+  },
+  {
+    "arabic": "المفتي",
+    "translation": "Muftī — scholar qualified to issue religious rulings.",
+    "category": "Sharīʿah"
+  },
+  {
+    "arabic": "القاضي",
+    "translation": "Qāḍī — Islamic judge.",
+    "category": "Sharīʿah"
+  },
+  {
+    "arabic": "المحكمة",
+    "translation": "Maḥkamah — Islamic court.",
+    "category": "Sharīʿah"
+  },
+  {
+    "arabic": "الشهادة",
+    "translation": "Shahādah — testimony or witness in Islamic law.",
+    "category": "Sharīʿah"
+  },
+  {
+    "arabic": "العدل",
+    "translation": "ʿAdl — justice, a fundamental principle of Islam.",
+    "category": "Sharīʿah"
+  },
+  {
+    "arabic": "الظلم",
+    "translation": "Ẓulm — injustice or oppression, forbidden in Islam.",
+    "category": "Sharīʿah"
+  },
+  {
+    "arabic": "المصلحة",
+    "translation": "Maṣlaḥah — public interest in Islamic jurisprudence.",
+    "category": "Sharīʿah"
+  },
+  {
+    "arabic": "المفسدة",
+    "translation": "Mafsadah — corruption or harm to be avoided.",
+    "category": "Sharīʿah"
+  },
+  {
+    "arabic": "الحكمة",
+    "translation": "Ḥikmah — wisdom behind Islamic rulings.",
+    "category": "Sharīʿah"
+  },
+  {
+    "arabic": "الدليل",
+    "translation": "Dalīl — evidence from Qur'an, Sunnah, or scholarly reasoning.",
+    "category": "Sharīʿah"
+  }
+]

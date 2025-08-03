@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scholar Dashboard - Arabic Translation Platform</title>
+    <meta name="description" content="Scholar review and approval interface for Arabic to English scholarly translation">
+    <link rel="stylesheet" href="{{ url_for('static', path='/style.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', path='/scholar.css') }}">
+</head>
+<body>
+    <!-- Loading Overlay -->
+    <div id="loading-overlay" class="loading-overlay">
+        <div class="loading-content">
+            <div class="spinner large"></div>
+            <p class="loading-text">Loading Scholar Dashboard...</p>
+        </div>
+    </div>
+
+    <!-- Main Application Shell -->
+    <div class="app-shell">
+        <!-- Header -->
+        <header class="app-header">
+            <div class="header-content">
+                <div class="header-left">
+                    <h1 class="app-title">Scholar Dashboard</h1>
+                    <p class="app-subtitle">Translation Review & Approval Workflow</p>
+                </div>
+                <div class="header-right">
+                    <div class="scholar-info">
+                        <span class="scholar-name">Dr. Scholar</span>
+                        <span class="scholar-role">Islamic Studies</span>
+                    </div>
+                    <div class="system-health" id="overall-status">
+                        <span class="status-indicator"></span>
+                        <span class="status-text">Checking...</span>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <!-- Review Queue Section -->
+            <section class="card review-queue-card">
+                <header class="card-header">
+                    <h2 class="card-title section-header">Approval Queue</h2>
+                    <div class="queue-stats">
+                        <span class="queue-count" id="queue-count">0</span>
+                        <span class="queue-label">pending reviews</span>
+                    </div>
+                </header>
+                <div class="card-body">
+                    <div class="queue-filters">
+                        <button class="filter-btn active" data-filter="all">All</button>
+                        <button class="filter-btn" data-filter="pending">Pending</button>
+                        <button class="filter-btn" data-filter="high-quality">High Quality</button>
+                        <button class="filter-btn" data-filter="needs-review">Needs Review</button>
+                    </div>
+                    
+                    <div class="review-list" id="review-list">
+                        <!-- Reviews will be loaded here -->
+                    </div>
+                    
+                    <div class="queue-empty" id="queue-empty" hidden>
+                        <div class="empty-state">
+                            <svg class="empty-icon" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M9 12l2 2 4-4"/>
+                                <path d="M21 12c-1 0-2-1-2-2s1-2 2-2 2 1 2 2-1 2-2 2z"/>
+                                <path d="M3 12c1 0 2-1 2-2s-1-2-2-2-2 1-2 2 1 2 2 2z"/>
+                            </svg>
+                            <h3>No Pending Reviews</h3>
+                            <p>All translations have been reviewed and approved.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Quality Metrics Section -->
+            <section class="card metrics-card">
+                <header class="card-header">
+                    <h2 class="card-title section-header">Quality Metrics</h2>
+                    <div class="metrics-summary">
+                        <span class="avg-score" id="avg-score">--</span>
+                        <span class="score-label">average quality</span>
+                    </div>
+                </header>
+                <div class="card-body">
+                    <div class="metrics-grid">
+                        <div class="metric-item">
+                            <div class="metric-header">
+                                <h3 class="metric-title">Accuracy</h3>
+                                <span class="metric-icon">🎯</span>
+                            </div>
+                            <div class="metric-value" id="accuracy-score">--</div>
+                            <div class="metric-bar">
+                                <div class="metric-fill" id="accuracy-bar" style="width: 0%"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="metric-item">
+                            <div class="metric-header">
+                                <h3 class="metric-title">Fluency</h3>
+                                <span class="metric-icon">📝</span>
+                            </div>
+                            <div class="metric-value" id="fluency-score">--</div>
+                            <div class="metric-bar">
+                                <div class="metric-fill" id="fluency-bar" style="width: 0%"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="metric-item">
+                            <div class="metric-header">
+                                <h3 class="metric-title">Theological Precision</h3>
+                                <span class="metric-icon">🕌</span>
+                            </div>
+                            <div class="metric-value" id="theological-score">--</div>
+                            <div class="metric-bar">
+                                <div class="metric-fill" id="theological-bar" style="width: 0%"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="metric-item">
+                            <div class="metric-header">
+                                <h3 class="metric-title">Glossary Compliance</h3>
+                                <span class="metric-icon">📚</span>
+                            </div>
+                            <div class="metric-value" id="glossary-score">--</div>
+                            <div class="metric-bar">
+                                <div class="metric-fill" id="glossary-bar" style="width: 0%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Translation Memory Section -->
+            <section class="card memory-card">
+                <header class="card-header">
+                    <h2 class="card-title section-header">Translation Memory</h2>
+                    <div class="memory-stats">
+                        <span class="memory-count" id="memory-count">0</span>
+                        <span class="memory-label">approved entries</span>
+                    </div>
+                </header>
+                <div class="card-body">
+                    <div class="memory-search">
+                        <input type="text" id="memory-search" placeholder="Search approved translations..." class="search-input">
+                        <button class="btn btn-secondary" id="search-btn">Search</button>
+                    </div>
+                    
+                    <div class="memory-results" id="memory-results">
+                        <!-- Memory results will be loaded here -->
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Review Modal -->
+    <div class="modal" id="review-modal" hidden>
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 class="modal-title">Review Translation</h3>
+                <button class="modal-close" id="modal-close">&times;</button>
+            </div>
+            
+            <div class="modal-body">
+                <div class="review-content">
+                    <div class="text-section">
+                        <h4>Original Arabic Text</h4>
+                        <div class="text-display arabic-text" id="original-text"></div>
+                    </div>
+                    
+                    <div class="text-section">
+                        <h4>Translated English Text</h4>
+                        <div class="text-display english-text" id="translated-text"></div>
+                    </div>
+                    
+                    <div class="quality-section">
+                        <h4>Quality Assessment</h4>
+                        <div class="quality-scores" id="quality-scores">
+                            <!-- Quality scores will be displayed here -->
+                        </div>
+                    </div>
+                    
+                    <div class="review-form">
+                        <h4>Scholar Review</h4>
+                        <div class="form-group">
+                            <label for="review-comments">Comments</label>
+                            <textarea id="review-comments" placeholder="Add your review comments..." rows="4"></textarea>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label>Quality Score Override</label>
+                            <div class="score-override">
+                                <div class="score-item">
+                                    <label>Accuracy</label>
+                                    <input type="range" id="accuracy-override" min="0" max="100" value="80">
+                                    <span class="score-value" id="accuracy-value">80</span>
+                                </div>
+                                <div class="score-item">
+                                    <label>Fluency</label>
+                                    <input type="range" id="fluency-override" min="0" max="100" value="80">
+                                    <span class="score-value" id="fluency-value">80</span>
+                                </div>
+                                <div class="score-item">
+                                    <label>Theological Precision</label>
+                                    <input type="range" id="theological-override" min="0" max="100" value="80">
+                                    <span class="score-value" id="theological-value">80</span>
+                                </div>
+                                <div class="score-item">
+                                    <label>Glossary Compliance</label>
+                                    <input type="range" id="glossary-override" min="0" max="100" value="80">
+                                    <span class="score-value" id="glossary-value">80</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="modal-footer">
+                <button class="btn btn-secondary" id="reject-btn">Reject</button>
+                <button class="btn btn-secondary" id="needs-revision-btn">Needs Revision</button>
+                <button class="btn btn-primary" id="approve-btn">Approve</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', path='/scholar.js') }}"></script>
+</body>
+</html> 

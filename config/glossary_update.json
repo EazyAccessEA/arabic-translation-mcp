@@ -1,0 +1,53 @@
+{
+  "updates": [
+    {
+      "arabic": "الله",
+      "translation": "Allah — The one true God, worthy of all worship.",
+      "transliteration": "Allāh",
+      "category": "Qurʾānic Terms",
+      "preserve": true,
+      "context_sensitive": false,
+      "notes": "Never translate - preserve as Allah"
+    },
+    {
+      "arabic": "القرآن",
+      "translation": "the Qurʾān — The final revelation from Allah to Prophet Muhammad ﷺ",
+      "transliteration": "al-Qurʾān",
+      "category": "Qurʾānic Terms",
+      "preserve": true,
+      "context_sensitive": false,
+      "notes": "The Holy Quran"
+    },
+    {
+      "arabic": "التوحيد",
+      "translation": "Tawḥīd — Singling out Allah in worship, Lordship, and Names and Attributes",
+      "transliteration": "at-Tawḥīd",
+      "category": "ʿAqīdah",
+      "preserve": true,
+      "context_sensitive": false,
+      "notes": "Islamic monotheism"
+    },
+    {
+      "arabic": "الصلاة",
+      "translation": "Ṣalāh — the ritual prayer performed five times daily",
+      "transliteration": "aṣ-Ṣalāh",
+      "category": "Fiqh",
+      "preserve": true,
+      "context_sensitive": true,
+      "alternatives": ["prayer", "ritual prayer"],
+      "notes": "Formal Islamic prayer"
+    },
+    {
+      "arabic": "الزكاة",
+      "translation": "Zakāh — obligatory charity to purify wealth",
+      "transliteration": "az-Zakāh",
+      "category": "Fiqh",
+      "preserve": true,
+      "context_sensitive": true,
+      "alternatives": ["charity", "alms"],
+      "notes": "Obligatory Islamic almsgiving"
+    }
+  ],
+  "update_type": "comprehensive_islamic_glossary",
+  "scholar_approved": true
+}

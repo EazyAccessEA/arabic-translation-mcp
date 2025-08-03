@@ -1,0 +1,71 @@
+version: '3.8'
+
+services:
+  mcp-core:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile-core
+    ports:
+      - "8000:8000"
+    environment:
+      - LOG_LEVEL=INFO
+    volumes:
+      - ../logs:/app/logs
+    networks:
+      - mcp-network
+
+  ingestion:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile-ingestion
+    ports:
+      - "8001:8001"
+    environment:
+      - LOG_LEVEL=INFO
+    volumes:
+      - ../logs:/app/logs
+    networks:
+      - mcp-network
+
+  ocr:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile-ocr
+    ports:
+      - "8002:8002"
+    environment:
+      - LOG_LEVEL=INFO
+    volumes:
+      - ../logs:/app/logs
+    networks:
+      - mcp-network
+
+  translation:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile-translation
+    ports:
+      - "8004:8004"
+    environment:
+      - LOG_LEVEL=INFO
+    volumes:
+      - ../logs:/app/logs
+    networks:
+      - mcp-network
+
+  ui:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile-ui
+    ports:
+      - "8080:8080"
+    environment:
+      - LOG_LEVEL=INFO
+    volumes:
+      - ../logs:/app/logs
+    networks:
+      - mcp-network
+
+networks:
+  mcp-network:
+    driver: bridge

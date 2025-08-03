@@ -1,0 +1,51 @@
+# Core FastAPI dependencies
+fastapi==0.116.1
+uvicorn[standard]==0.32.1
+pydantic==2.11.7
+
+# HTTP client for async requests
+httpx==0.28.1
+
+# Image and document processing
+Pillow==11.3.0
+opencv-python-headless==4.12.0.88
+pytesseract==0.3.13
+pdf2image==1.17.0
+PyPDF2==3.0.1
+python-docx==1.2.0
+
+# OCR and text processing
+numpy==2.2.6
+regex==2025.7.34
+
+# Data handling
+pandas==2.3.1
+pyarrow==21.0.0
+
+# Machine learning (for future enhancements)
+torch==2.4.1
+transformers==4.48.2
+accelerate==1.9.0
+
+# Utilities
+python-multipart==0.0.20
+aiofiles==24.1.0
+python-magic==0.4.27
+
+# Authentication (for future use)
+PyJWT==2.10.0
+
+# Development and testing
+pytest==8.3.4
+pytest-asyncio==0.24.0
+black==24.10.0
+flake8==7.3.0 
+
+fastapi
+uvicorn
+pydantic
+sqlalchemy
+psycopg2-binary
+celery
+aio_pika
+python-multipart

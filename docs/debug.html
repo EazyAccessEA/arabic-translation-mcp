@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Debug Dashboard</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        .status { padding: 10px; margin: 10px 0; background: #f0f0f0; }
+    </style>
+</head>
+<body>
+    <h1>Debug Dashboard</h1>
+    <div id="status">Loading...</div>
+    
+    <script>
+        console.log('Debug page loading...');
+        document.getElementById('status').innerHTML = 'Page loaded successfully!';
+        
+        // Test API calls
+        fetch('/services/status')
+            .then(response => response.json())
+            .then(data => {
+                console.log('Services status:', data);
+                document.getElementById('status').innerHTML = 'API working! Services: ' + JSON.stringify(data.services, null, 2);
+            })
+            .catch(error => {
+                console.error('API error:', error);
+                document.getElementById('status').innerHTML = 'API Error: ' + error.message;
+            });
+    </script>
+</body>
+</html>

@@ -1,0 +1,1 @@
+# Glossary & Translation Memory MCP Service
